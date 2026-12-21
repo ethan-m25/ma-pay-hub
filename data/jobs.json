@@ -1,10 +1,10 @@
 {
   "meta": {
-    "count": 10636,
-    "active": 7308,
-    "new_today": 3,
+    "count": 10655,
+    "active": 7154,
+    "new_today": 19,
     "links_newly_archived": 0,
-    "updated": "2026-12-20T04:49:39Z",
+    "updated": "2026-12-21T04:59:38Z",
     "state": "Massachusetts",
     "law": "⚖️ MA M.G.L. c.149 §205A",
     "currency": "USD",
@@ -94535,7 +94535,7 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "general-manager---ca-cic-11992443",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-07-06",
       "scraped": "2026-07-06",
       "last_seen": "2026-07-06",
@@ -94546,7 +94546,9 @@
       "category_title": null,
       "classifier_version": "gemma4:12b|codex-v1.0|p4",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Group Vice President",
@@ -99014,12 +99016,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "technical-consultant-ramp-83902783",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-07-08",
       "scraped": "2026-07-08",
       "last_seen": "2026-07-08",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Technical Consultant, Oracle Fusion",
@@ -99070,12 +99074,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "account-executive--s-vanta-83902783",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-07-08",
       "scraped": "2026-07-08",
       "last_seen": "2026-07-08",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Account Manager, Early Stage",
@@ -103179,12 +103185,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "field-marketing-mana-sevenai-39702946",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-07-09",
       "scraped": "2026-07-09",
       "last_seen": "2026-07-09",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director, Platform Accounts Management",
@@ -112364,12 +112372,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "senior-manager-of-cu-suno-34659586",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-07-19",
       "scraped": "2026-07-19",
       "last_seen": "2026-07-19",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Field Sales Territory Manager",
@@ -119885,12 +119895,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "executive-business-c-vercel-70142089",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-07-30",
       "scraped": "2026-07-30",
       "last_seen": "2026-07-30",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Compensation Program Manager",
@@ -122691,12 +122703,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-software-engi-affirm-33656700",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-08-03",
       "scraped": "2026-08-03",
       "last_seen": "2026-08-03",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Software Engineer, Fullstack (Card Acquisition)",
@@ -128169,12 +128183,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "staff-detection---re-suno-02363374",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-08-04",
       "scraped": "2026-08-04",
       "last_seen": "2026-08-04",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Partner Success Manager",
@@ -139313,12 +139329,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "financial-model-risk-affirm-98472447",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-08-20",
       "scraped": "2026-08-20",
       "last_seen": "2026-08-20",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "GTM Strategy & Operations Lead",
@@ -141322,12 +141340,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "executive-search-ope-flagshippioneer-84716389",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-08-20",
       "scraped": "2026-08-20",
       "last_seen": "2026-08-20",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Account Director, US Federal Financials & Capitol Hill",
@@ -142676,12 +142696,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "principal-engineer---xenon-71114707",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-08-21",
       "scraped": "2026-08-21",
       "last_seen": "2026-08-21",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Logistics Manager",
@@ -144916,12 +144938,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "director--pharmacolo-flagshippioneer-03182264",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-08-26",
       "scraped": "2026-08-26",
       "last_seen": "2026-08-26",
       "location_display": "Somerville, MA",
-      "location_city": "Somerville"
+      "location_city": "Somerville",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Manager/Senior Manager, Legal Technology and AI",
@@ -145719,12 +145743,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "associate-director-d-xenon-03182264",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-08-26",
       "scraped": "2026-08-26",
       "last_seen": "2026-08-26",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Security Analyst - Tier 2",
@@ -149837,12 +149863,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "lead--technical-acco-affirm-08234663",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-03",
       "scraped": "2026-09-03",
       "last_seen": "2026-09-03",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Legal Operations Analyst II",
@@ -153656,12 +153684,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "software-engineer--i-vanta-08234665",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-03",
       "scraped": "2026-09-03",
       "last_seen": "2026-09-03",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Staff Software Engineer, Foundations Data Platform",
@@ -156548,12 +156578,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "director-of-product--whoop-94604955",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-04",
       "scraped": "2026-09-04",
       "last_seen": "2026-09-04",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director, Product Quality",
@@ -156604,12 +156636,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "director--security-e-whoop-94604955",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-04",
       "scraped": "2026-09-04",
       "last_seen": "2026-09-04",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director, Technical Recruiting",
@@ -156919,12 +156953,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "manager-and-senior-m-whoop-94604955",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-04",
       "scraped": "2026-09-04",
       "last_seen": "2026-09-04",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Manager, Creative Operations",
@@ -157377,12 +157413,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "security-architect-whoop-94604955",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-04",
       "scraped": "2026-09-04",
       "last_seen": "2026-09-04",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Security Detection Engineer",
@@ -158467,12 +158505,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "senior-product-desig-whoop-94604955",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-04",
       "scraped": "2026-09-04",
       "last_seen": "2026-09-04",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Product Designer, Ecommerce & Web Experiences (Growth)",
@@ -158581,12 +158621,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "senior-product-manag-whoop-94604955",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-04",
       "scraped": "2026-09-04",
       "last_seen": "2026-09-04",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Product Manager (Platform)",
@@ -159244,12 +159286,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "software-engineer-ii-whoop-94604955",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-04",
       "scraped": "2026-09-04",
       "last_seen": "2026-09-04",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Software Engineer II (Full Stack, Growth)",
@@ -163526,12 +163570,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "principal-product-ma-clickup-67306744",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-06",
       "scraped": "2026-09-06",
       "last_seen": "2026-09-06",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Insurance Producer - Commercial Lines",
@@ -164835,12 +164881,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "health-center-manage-pplm-12928795",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-10",
       "scraped": "2026-09-10",
       "last_seen": "2026-09-10",
       "location_display": "Worcester, MA",
-      "location_city": "Worcester"
+      "location_city": "Worcester",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Product Designer",
@@ -165752,12 +165800,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "principal--clinical--headway-12928796",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-10",
       "scraped": "2026-09-10",
       "last_seen": "2026-09-10",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Principal Product Manager, Payer & Outcomes Data",
@@ -171081,12 +171131,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "vp--customer-success-videa-ai-44940228",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-15",
       "scraped": "2026-09-15",
       "last_seen": "2026-09-15",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director/Senior Director, Human Resources, Commercial",
@@ -171253,12 +171305,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "director-of-battery--whoop-44940228",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-15",
       "scraped": "2026-09-15",
       "last_seen": "2026-09-15",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Hardware Engineering Program Manager",
@@ -173984,12 +174038,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "technical-cx-special-harvey-17738251",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-17",
       "scraped": "2026-09-17",
       "last_seen": "2026-09-17",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Editor",
@@ -174268,12 +174324,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "senior-named-account-cloudflare-04163222",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-18",
       "scraped": "2026-09-18",
       "last_seen": "2026-09-18",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "GTM Innovation Account Executive",
@@ -178163,12 +178221,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "strategic-product-pa-vercel-36186105",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-23",
       "scraped": "2026-09-23",
       "last_seen": "2026-09-23",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Wrecker/Rollback Tow Truck Driver - ADESA Yaphank",
@@ -178327,12 +178387,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "product-manager-mixpanel-36186105",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-23",
       "scraped": "2026-09-23",
       "last_seen": "2026-09-23",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Manager, Product Design",
@@ -179321,12 +179383,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "global-supply-manage-whoop-36186109",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-23",
       "scraped": "2026-09-23",
       "last_seen": "2026-09-23",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Hardware Test Engineer (Manufacturing",
@@ -181460,12 +181524,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "senior-hardware-engi-runlaminar-08968748",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-25",
       "scraped": "2026-09-25",
       "last_seen": "2026-09-25",
       "location_display": "Somerville, MA",
-      "location_city": "Somerville"
+      "location_city": "Somerville",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Software Engineer, Edge Platform",
@@ -182197,12 +182263,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "security-program-man-openai-08968748",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-25",
       "scraped": "2026-09-25",
       "last_seen": "2026-09-25",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Scientist, Analytical Development",
@@ -182338,12 +182406,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "senior-manager--comm-whoop-08968748",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-09-25",
       "scraped": "2026-09-25",
       "last_seen": "2026-09-25",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director, Research Operations",
@@ -184420,12 +184490,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "principal-campaign-m-cloudflare-28150701",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-01",
       "scraped": "2026-10-01",
       "last_seen": "2026-10-01",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Account Executive, SLED (DC Metro)",
@@ -187103,12 +187175,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "lead-corporate-secur-suno-28150704",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-01",
       "scraped": "2026-10-01",
       "last_seen": "2026-10-01",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Accelerated Growth Lead",
@@ -187669,12 +187743,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "staff-product-manage-affirm-13818187",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-02",
       "scraped": "2026-10-02",
       "last_seen": "2026-10-02",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Staff Product Manager, Credit & Pricing",
@@ -187696,12 +187772,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "staff-product-manage-affirm-13818187",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-02",
       "scraped": "2026-10-02",
       "last_seen": "2026-10-02",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Account Executive, Strategic",
@@ -188802,12 +188880,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "strategy---ops-lead--clipboard-13818188",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-02",
       "scraped": "2026-10-02",
       "last_seen": "2026-10-02",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Business Systems Analyst",
@@ -189032,12 +189112,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "legal-engineer--in-h-harvey-13818188",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-02",
       "scraped": "2026-10-02",
       "last_seen": "2026-10-02",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Legal Engineer (Law Firm, Corporate)",
@@ -189059,12 +189141,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "legal-engineer--law--harvey-13818188",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-02",
       "scraped": "2026-10-02",
       "last_seen": "2026-10-02",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Sales Manager, Mid Market",
@@ -189256,12 +189340,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "senior-radio-frequen-whoop-13818188",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-02",
       "scraped": "2026-10-02",
       "last_seen": "2026-10-02",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Staff Mechanical Engineer (NPI)",
@@ -205503,12 +205589,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-demand-genera-netlify-93545477",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-04",
       "scraped": "2026-10-04",
       "last_seen": "2026-10-04",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director of Communications",
@@ -206478,12 +206566,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "manager--hr-operatio-aloyoga-93545477",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-04",
       "scraped": "2026-10-04",
       "last_seen": "2026-10-04",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Manager of Data Engineering",
@@ -208607,12 +208697,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "paid-search-manager--wpromote-93545479",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-04",
       "scraped": "2026-10-04",
       "last_seen": "2026-10-04",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Paid Social Manager (B2B)",
@@ -208719,12 +208811,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-director--b2b-wpromote-93545479",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-04",
       "scraped": "2026-10-04",
       "last_seen": "2026-10-04",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Director, Client Strategy (Senior Media Director)",
@@ -208775,12 +208869,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-director--gro-wpromote-93545479",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-04",
       "scraped": "2026-10-04",
       "last_seen": "2026-10-04",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Director, Paid Social",
@@ -211607,12 +211703,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "staff-software-engin-vanta-73240039",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-05",
       "scraped": "2026-10-05",
       "last_seen": "2026-10-05",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Counsel, Corporate & Risk",
@@ -215249,12 +215347,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "scientist--lentivira-asimov-45965325",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-07",
       "scraped": "2026-10-07",
       "last_seen": "2026-10-07",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Veterinary Recruiter",
@@ -215392,12 +215492,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "senior-global-supply-whoop-45965325",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-07",
       "scraped": "2026-10-07",
       "last_seen": "2026-10-07",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Research Manager, Weekend Team",
@@ -216699,12 +216801,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "director--trade-mark-whoop-32461436",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-08",
       "scraped": "2026-10-08",
       "last_seen": "2026-10-08",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Electrical Engineer II",
@@ -216977,12 +217081,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-customer-engi-mixpanel-18968796",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-09",
       "scraped": "2026-10-09",
       "last_seen": "2026-10-09",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Product Designer, Real Estate Transactions",
@@ -218653,12 +218759,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-manager--stra-wpromote-05226962",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-10",
       "scraped": "2026-10-10",
       "last_seen": "2026-10-10",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Alpha Data Services Senior Business Analyst - IBOR ABOR - VP",
@@ -219654,12 +219762,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-frontend-engi-langchain-05226962",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-10",
       "scraped": "2026-10-10",
       "last_seen": "2026-10-10",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Enterprise Account Executive - Austin",
@@ -219737,12 +219847,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "director-of-embedded-whoop-05226962",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-10",
       "scraped": "2026-10-10",
       "last_seen": "2026-10-10",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Integrations Engineer II, Business Systems",
@@ -219907,12 +220019,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "senior-sensor-algori-whoop-05226963",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-10",
       "scraped": "2026-10-10",
       "last_seen": "2026-10-10",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Staff AI Researcher (Foundation AI)",
@@ -220075,12 +220189,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "staff-security-engin-delinea-05226963",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-10",
       "scraped": "2026-10-10",
       "last_seen": "2026-10-10",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Pricing Strategy Director",
@@ -220265,12 +220381,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "research-associate-i-flagshippioneer-73620423",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-13",
       "scraped": "2026-10-13",
       "last_seen": "2026-10-13",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Web Marketing Program Coordinator",
@@ -222444,12 +222562,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "senior-ios-engineer--whoop-50874165",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-14",
       "scraped": "2026-10-14",
       "last_seen": "2026-10-14",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Technical Program Manager (NPI)",
@@ -222666,12 +222786,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "vice-president--grow-justworks-37324741",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-15",
       "scraped": "2026-10-15",
       "last_seen": "2026-10-15",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Account Executive, SLED (PacNW)",
@@ -222747,12 +222869,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "senior-project-devel-highlandfleets--37324741",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-15",
       "scraped": "2026-10-15",
       "last_seen": "2026-10-15",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director, Features System Engineering",
@@ -225341,12 +225465,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "forward-deployed-eng-pagerduty-10144440",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-17",
       "scraped": "2026-10-17",
       "last_seen": "2026-10-17",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Principal Industry Analyst Relations",
@@ -225368,12 +225494,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "senior-principal-ind-pagerduty-10144440",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-17",
       "scraped": "2026-10-17",
       "last_seen": "2026-10-17",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Photo Retoucher",
@@ -225422,12 +225550,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "vp-of-engineering-wpromote-10144440",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-17",
       "scraped": "2026-10-17",
       "last_seen": "2026-10-17",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Wealth Operations & Supervision, Vice President (Wealth Custody and Clearing)",
@@ -226408,12 +226538,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "director--clinical-p-headway-96385994",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-18",
       "scraped": "2026-10-18",
       "last_seen": "2026-10-18",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director, People Operations",
@@ -226464,12 +226596,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "lifecycle-marketing--headway-96385994",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-18",
       "scraped": "2026-10-18",
       "last_seen": "2026-10-18",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Lifecycle Marketing Manager, Provider Experience",
@@ -226572,12 +226706,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-engineering-m-headway-96385994",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-18",
       "scraped": "2026-10-18",
       "last_seen": "2026-10-18",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Vendor Operations Lead, CX",
@@ -228394,12 +228530,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-sales-enginee-delinea-69344159",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-20",
       "scraped": "2026-10-20",
       "last_seen": "2026-10-20",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Commercial & Go To Market Lead",
@@ -231970,12 +232108,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "strategic-solutions--clickup-28650803",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-23",
       "scraped": "2026-10-23",
       "last_seen": "2026-10-23",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Payroll Analyst",
@@ -232107,12 +232247,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "principal-technical--grafanalabs-14989519",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-24",
       "scraped": "2026-10-24",
       "last_seen": "2026-10-24",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Product Marketing Manager  | US | Remote",
@@ -233148,12 +233290,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "implementation-speci-affirm-73920763",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-27",
       "scraped": "2026-10-27",
       "last_seen": "2026-10-27",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Software Engineer, Backend (AI Platform)",
@@ -234502,12 +234646,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "staff-software-engin-affirm-60639203",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-28",
       "scraped": "2026-10-28",
       "last_seen": "2026-10-28",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Staff Software Engineer, Frontend (Decisions Orchestration)",
@@ -235437,12 +235583,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "product-designer-ii--whoop-60639205",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-28",
       "scraped": "2026-10-28",
       "last_seen": "2026-10-28",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Security Analyst",
@@ -235881,12 +236029,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "commercial-sales-dir-cloudflare-49015913",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-29",
       "scraped": "2026-10-29",
       "last_seen": "2026-10-29",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Machine Learning Engineer 2",
@@ -236700,12 +236850,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-technical-mar-delinea-49015913",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-29",
       "scraped": "2026-10-29",
       "last_seen": "2026-10-29",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Communications Coordinator",
@@ -236893,12 +237045,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-strategic-mar-grafanalabs-33440208",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-30",
       "scraped": "2026-10-30",
       "last_seen": "2026-10-30",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Program Manager, Talent Development",
@@ -236949,12 +237103,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "finance-and-accounti-rai-33440208",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-30",
       "scraped": "2026-10-30",
       "last_seen": "2026-10-30",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Manufacturing Electrical Engineer",
@@ -237636,12 +237792,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "compensation-analyst-affirm-19778250",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-31",
       "scraped": "2026-10-31",
       "last_seen": "2026-10-31",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Manager, Sales Engineering",
@@ -238482,12 +238640,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "staff-product-manage-whoop-19778250",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-10-31",
       "scraped": "2026-10-31",
       "last_seen": "2026-10-31",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Product Manager - Identity Inventory, Correlation and Graph",
@@ -238699,12 +238859,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-software-engi-vanta-06007407",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-01",
       "scraped": "2026-11-01",
       "last_seen": "2026-11-01",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Staff Product Designer, Activation",
@@ -239201,12 +239363,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-product-manag-ashby-06007407",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-01",
       "scraped": "2026-11-01",
       "last_seen": "2026-11-01",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Staff Product Manager",
@@ -239228,12 +239392,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "staff-product-manage-ashby-06007407",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-01",
       "scraped": "2026-11-01",
       "last_seen": "2026-11-01",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Enterprise Account Executive - Oregon",
@@ -239454,12 +239620,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-infrastructur-harvey-06007407",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-01",
       "scraped": "2026-11-01",
       "last_seen": "2026-11-01",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior People Systems Analyst",
@@ -239595,12 +239763,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "manufacturing-qualit-openai-06007407",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-01",
       "scraped": "2026-11-01",
       "last_seen": "2026-11-01",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Mechanical Lead",
@@ -262853,12 +263023,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "head-of-event-market-coderabbit-71336088",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-04",
       "scraped": "2026-11-04",
       "last_seen": "2026-11-04",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Legal Engineer (Law Firm, Litigation/Regulatory)",
@@ -262880,12 +263052,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "legal-engineer--law--harvey-71336088",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-04",
       "scraped": "2026-11-04",
       "last_seen": "2026-11-04",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Paid Media Manager",
@@ -262965,12 +263139,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "associate-director---flagshippioneer-56027925",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-05",
       "scraped": "2026-11-05",
       "last_seen": "2026-11-05",
       "location_display": "Watertown, MA",
-      "location_city": "Watertown"
+      "location_city": "Watertown",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Principal Scientist, Structural Biology / Protein Biophysics",
@@ -264391,12 +264567,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "talent-partner-netlify-42413629",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-06",
       "scraped": "2026-11-06",
       "last_seen": "2026-11-06",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Staff Software Engineer, Mobile (P4)",
@@ -265566,12 +265744,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "manager--technical-a-whoop-42413632",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-06",
       "scraped": "2026-11-06",
       "last_seen": "2026-11-06",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Software Engineer (Quality, Health Records)",
@@ -265906,12 +266086,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "senior-director--cor-mixpanel-28830346",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-07",
       "scraped": "2026-11-07",
       "last_seen": "2026-11-07",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Staff Security Engineer",
@@ -267207,12 +267389,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "associate-legal-engi-harvey-01427220",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-09",
       "scraped": "2026-11-09",
       "last_seen": "2026-11-09",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Lead, APEX Strategy and Operations",
@@ -267425,12 +267609,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "help-desk-associate-aloyoga-87975929",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-10",
       "scraped": "2026-11-10",
       "last_seen": "2026-11-10",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Sales & Service Manager - Old Orchard",
@@ -268059,12 +268245,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "manager--vulnerabili-delinea-87975930",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-10",
       "scraped": "2026-11-10",
       "last_seen": "2026-11-10",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Cloud Engineer - Governance",
@@ -268883,12 +269071,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-customer-engi-mixpanel-74587505",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-11",
       "scraped": "2026-11-11",
       "last_seen": "2026-11-11",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Customer Value Architect",
@@ -269047,12 +269237,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "senior-software-engi-mixpanel-74587505",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-11",
       "scraped": "2026-11-11",
       "last_seen": "2026-11-11",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Software Engineer, Growth",
@@ -269184,12 +269376,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "security-operations--aloyoga-74587506",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-11",
       "scraped": "2026-11-11",
       "last_seen": "2026-11-11",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Technical Designer, Sweaters",
@@ -269238,12 +269432,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "electrical-engineeri-rai-74587506",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-11",
       "scraped": "2026-11-11",
       "last_seen": "2026-11-11",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Hardware Engineer - Electrical",
@@ -269265,12 +269461,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "hardware-engineer----rai-74587506",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-11",
       "scraped": "2026-11-11",
       "last_seen": "2026-11-11",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Hardware Integration and Test Engineer",
@@ -269292,12 +269490,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "hardware-integration-rai-74587506",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-11",
       "scraped": "2026-11-11",
       "last_seen": "2026-11-11",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Research Machinist",
@@ -269319,12 +269519,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "research-machinist-rai-74587506",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-11",
       "scraped": "2026-11-11",
       "last_seen": "2026-11-11",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Stamford or Boston - Transfer Agency and Intermediary Oversight, AVP - State Street Investment Management",
@@ -271857,12 +272059,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "fleet-reliability-en-highlandfleets--47314609",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-13",
       "scraped": "2026-11-13",
       "last_seen": "2026-11-13",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Cloud Security Engineer",
@@ -273846,12 +274050,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-hr-partner-twilio-92848453",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-17",
       "scraped": "2026-11-17",
       "last_seen": "2026-11-17",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Chief of Staff, Product",
@@ -274769,12 +274975,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "senior-tech-lead--da-whoop-92848454",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-17",
       "scraped": "2026-11-17",
       "last_seen": "2026-11-17",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Software Engineering Manager, Business Systems",
@@ -275265,12 +275473,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "regional-sales-direc-grafanalabs-79296451",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-18",
       "scraped": "2026-11-18",
       "last_seen": "2026-11-18",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director, Total Rewards",
@@ -275597,12 +275807,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "robotics-software-en-rai-79296451",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-18",
       "scraped": "2026-11-18",
       "last_seen": "2026-11-18",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Software Engineer Interactive Mobility",
@@ -275624,12 +275836,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "senior-software-engi-rai-79296451",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-18",
       "scraped": "2026-11-18",
       "last_seen": "2026-11-18",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Sim2Real Robotics Research Scientist",
@@ -275651,12 +275865,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "sim2real-robotics-re-rai-79296451",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-18",
       "scraped": "2026-11-18",
       "last_seen": "2026-11-18",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Software and Controls Team Lead",
@@ -275707,12 +275923,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "sr--build-engineer-rai-79296451",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-18",
       "scraped": "2026-11-18",
       "last_seen": "2026-11-18",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Sr. Simulation Engineer",
@@ -275734,12 +275952,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "sr--simulation-engin-rai-79296451",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-18",
       "scraped": "2026-11-18",
       "last_seen": "2026-11-18",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Account Executive (FinTech)",
@@ -278831,12 +279051,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "director--solutions--coursera-51430676",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-20",
       "scraped": "2026-11-20",
       "last_seen": "2026-11-20",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Treasury Analyst",
@@ -279567,12 +279789,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "grc-analyst-ii-whoop-51430707",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-20",
       "scraped": "2026-11-20",
       "last_seen": "2026-11-20",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director, Product Management",
@@ -279974,12 +280198,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "senior-customer-succ-contentful-38456261",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-21",
       "scraped": "2026-11-21",
       "last_seen": "2026-11-21",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Assistant Director",
@@ -280001,12 +280227,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "assistant-director-littlesprouts-38456261",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-21",
       "scraped": "2026-11-21",
       "last_seen": "2026-11-21",
       "location_display": "Natick, MA",
-      "location_city": "Natick"
+      "location_city": "Natick",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Early Education School Leader",
@@ -281155,12 +281383,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "project-development--highlandfleets--97606770",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-24",
       "scraped": "2026-11-24",
       "last_seen": "2026-11-24",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Project Financial Analyst",
@@ -282346,12 +282576,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "sales-compensation-m-twilio-84027851",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-25",
       "scraped": "2026-11-25",
       "last_seen": "2026-11-25",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Technical Account Manager",
@@ -282373,12 +282605,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "technical-account-ma-twilio-84027851",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-25",
       "scraped": "2026-11-25",
       "last_seen": "2026-11-25",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Recruiting Operations Manager",
@@ -282456,12 +282690,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "global-industry-lead-coursera-84027851",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-25",
       "scraped": "2026-11-25",
       "last_seen": "2026-11-25",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Project Manager, Architecture & Store Design",
@@ -283434,12 +283670,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "it-denovo-specialist-veterinaryemerg-70429080",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-11-26",
       "scraped": "2026-11-26",
       "last_seen": "2026-11-26",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Medical Director - Bel Air, MD",
@@ -284606,12 +284844,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "scientist-i-ii--comp-flagshippioneer-78404072",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-09",
       "scraped": "2026-12-09",
       "last_seen": "2026-12-09",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Scientist I, Materials Management",
@@ -284876,12 +285116,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "technical-sales-spec-flagshippioneer-78404072",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-09",
       "scraped": "2026-12-09",
       "last_seen": "2026-12-09",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Vice President, Head of Biology",
@@ -286257,12 +286499,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "machine-learning-eng-rai-78404073",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-09",
       "scraped": "2026-12-09",
       "last_seen": "2026-12-09",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Machine Learning Engineering Technical Lead",
@@ -286284,12 +286528,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "machine-learning-eng-rai-78404073",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-09",
       "scraped": "2026-12-09",
       "last_seen": "2026-12-09",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director, Information Security",
@@ -286365,12 +286611,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "energy-operations-an-highlandfleets--78404073",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-09",
       "scraped": "2026-12-09",
       "last_seen": "2026-12-09",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Marketing Events Manager",
@@ -286392,12 +286640,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "marketing-events-man-highlandfleets--78404073",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-09",
       "scraped": "2026-12-09",
       "last_seen": "2026-12-09",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Data Scientist - Technical Customer Success Team",
@@ -289596,12 +289846,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "senior-analyst--comm-whoop-78404073",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-09",
       "scraped": "2026-12-09",
       "last_seen": "2026-12-09",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Android Engineer, Connectivity",
@@ -289623,12 +289875,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "senior-android-engin-whoop-78404073",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-09",
       "scraped": "2026-12-09",
       "last_seen": "2026-12-09",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Designer, Brand Creative",
@@ -289704,12 +289958,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "senior-signal-proces-whoop-78404073",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-09",
       "scraped": "2026-12-09",
       "last_seen": "2026-12-09",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Specialist, Performance Media (Paid Social)",
@@ -289785,12 +290041,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "civic-data-partnersh-civilgrid-78404073",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-09",
       "scraped": "2026-12-09",
       "last_seen": "2026-12-09",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Cloud Engineer - FedRAMP",
@@ -289922,12 +290180,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "account-executive-clera-78404073",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-09",
       "scraped": "2026-12-09",
       "last_seen": "2026-12-09",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Head of Compliance",
@@ -290248,12 +290508,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "director--financial--formationbio-78404074",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-09",
       "scraped": "2026-12-09",
       "last_seen": "2026-12-09",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director/Senior Director, Data Governance",
@@ -290491,12 +290753,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "senior-director-of-a-formationbio-78404074",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-09",
       "scraped": "2026-12-09",
       "last_seen": "2026-12-09",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior / Principal Data Scientist, EHR AI",
@@ -290977,12 +291241,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "senior---principal-s-flagshippioneer-64733689",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-10",
       "scraped": "2026-12-10",
       "last_seen": "2026-12-10",
       "location_display": "Cambridge, MA",
-      "location_city": "Cambridge"
+      "location_city": "Cambridge",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "People Partner, R&D Engineering",
@@ -292699,12 +292965,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "client-success-manag-posh-ai-64733690",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-10",
       "scraped": "2026-12-10",
       "last_seen": "2026-12-10",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Forward Deployed Engineer",
@@ -292726,12 +292994,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "forward-deployed-eng-posh-ai-64733690",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-10",
       "scraped": "2026-12-10",
       "last_seen": "2026-12-10",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Implementation Engineer",
@@ -292753,12 +293023,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "implementation-engin-posh-ai-64733690",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-10",
       "scraped": "2026-12-10",
       "last_seen": "2026-12-10",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Account Executive",
@@ -292780,12 +293052,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-account-execu-posh-ai-64733690",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-10",
       "scraped": "2026-12-10",
       "last_seen": "2026-12-10",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Solutions Engineer",
@@ -293617,12 +293891,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "power-business-resea-cfsenergy-51057117",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-11",
       "scraped": "2026-12-11",
       "last_seen": "2026-12-11",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Power Electronics Engineer",
@@ -294103,12 +294379,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "senior-data-and-oper-cfsenergy-51057117",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-11",
       "scraped": "2026-12-11",
       "last_seen": "2026-12-11",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Director, Talent Acquisition",
@@ -295237,12 +295515,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "subassemblies-specia-cfsenergy-51057117",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-11",
       "scraped": "2026-12-11",
       "last_seen": "2026-12-11",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Technical Accounting and Internal Controls Lead",
@@ -296859,12 +297139,14 @@
       "work_mode": "onsite",
       "salary_type": "annual",
       "id": "field-technician-flagshippioneer-24861612",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "UAS Pilot and Field Technician",
@@ -298101,12 +298383,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-analytics-eng-twilio-24861613",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Manager, Software Engineering, Ola",
@@ -298209,12 +298493,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "software-development-twilio-24861613",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Software Engineer (L2) Messaging Channels Team",
@@ -298263,12 +298549,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "software-engineer--l-twilio-24861613",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Software Engineer Platform Access L3",
@@ -298290,12 +298578,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "software-engineer-pl-twilio-24861613",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director, GTM Finance",
@@ -298425,12 +298715,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "senior-fp-a-manager--pagerduty-24861657",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Solutions Engineer, Higher Ed/Government",
@@ -298452,12 +298744,14 @@
       "work_mode": "hybrid",
       "salary_type": "annual",
       "id": "senior-solutions-eng-coursera-24861657",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Operations Manager - Old Orchard",
@@ -300156,12 +300450,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "software-engineer--b-ramp-24861743",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Technical Consultant, Business Central | Mid-Market",
@@ -300210,12 +300506,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "technical-consultant-ramp-24861743",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Technical Consultant, NetSuite | Commercial",
@@ -300345,12 +300643,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "technical-consultant-ramp-24861743",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Technical Consultant, Workday Financial Planning | Enterprise",
@@ -300399,12 +300699,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "director--gtm---g-a--vanta-24861743",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Knowledge Engineer, Customer Education",
@@ -300561,12 +300863,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "staff-software-engin-vanta-24861744",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Accounting Manager",
@@ -300669,12 +300973,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "compliance-lead-headway-24861744",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Digital Marketing Channel Manager, Social & Premium Video",
@@ -300750,12 +301056,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "director--business-o-headway-24861744",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director, Consumer Comms & Social Media",
@@ -301020,12 +301328,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-field---event-replit-24861744",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "VP Federal Strategy & Partnership",
@@ -301398,12 +301708,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-data-analyst--imprint-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Engineering Manager, Subledger",
@@ -301614,12 +301926,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-ai-enablement-harvey-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Sr. People Systems Analyst, Advanced Comp",
@@ -301668,12 +301982,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "2026-data-center-ope-openai-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Account Associate - Austin",
@@ -301911,12 +302227,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "geotechnical-enginee-openai-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Head of Applied AI Architects – Commercial Sales (Midmarket, SMB)",
@@ -302019,12 +302337,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "sales-compensation-o-openai-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Global Security Investigator",
@@ -302073,12 +302393,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "staff-software-devel-delinea-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Core Systems Engineer",
@@ -302100,12 +302422,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "core-systems-enginee-clera-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Founding Engineer, Inference",
@@ -302127,12 +302451,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "founding-engineer--i-clera-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Founding Engineer, Speech Model Training",
@@ -302154,12 +302480,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "founding-engineer--s-clera-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Founding GTM",
@@ -302181,12 +302509,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "founding-gtm-clera-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Founding Sales Development Representative",
@@ -302208,12 +302538,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "founding-sales-devel-clera-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Operations Associate",
@@ -302262,12 +302594,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-data-integrat-clera-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Senior Structural Engineer",
@@ -302289,12 +302623,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "senior-structural-en-clera-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Strategic Account Executive, Data Center Liquid Cooling",
@@ -302316,12 +302652,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "strategic-account-ex-clera-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Director, Claims Platform Strategy",
@@ -302613,12 +302951,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "vice-president--stra-gravie-24861751",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Enterprise Account Executive, Defense",
@@ -303072,12 +303412,14 @@
       "work_mode": "remote",
       "salary_type": "annual",
       "id": "staff-ai-enablement--talkiatry-24861752",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Remote (MA)",
-      "location_city": ""
+      "location_city": "",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Staff Data Product Manager",
@@ -303606,12 +303948,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "principal-ai-ml-engi-prudentia-scien-10301394",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-14",
       "scraped": "2026-12-14",
       "last_seen": "2026-12-14",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Staff Software Engineer",
@@ -303768,12 +304112,14 @@
       "work_mode": "unknown",
       "salary_type": "annual",
       "id": "public-relations-man-highlandfleets--96500173",
-      "status": "active",
+      "status": "archived",
       "date_added": "2026-12-15",
       "scraped": "2026-12-15",
       "last_seen": "2026-12-15",
       "location_display": "Boston, MA",
-      "location_city": "Boston"
+      "location_city": "Boston",
+      "archived_date": "2026-12-20",
+      "archived_reason": "deadlink_diff_v1"
     },
     {
       "role": "Sales Strategy & Enablement Manager",
@@ -306768,6 +307114,501 @@
       "last_seen": "2026-12-19",
       "location_display": "Statewide (MA)",
       "location_city": ""
+    },
+    {
+      "role": "Head of Solutions Consulting, CRD Wealth and Advisor Platforms - Managing Director / Charles River Development",
+      "company": "State Street",
+      "min": 170000,
+      "max": 267500,
+      "location": "Massachusetts, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Burlington-Massachusetts/Head-of-Solutions-Consulting--CRD-Wealth-and-Advisor-Platforms---Managing-Director---Charles-River-Development_R-802508",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 97500,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Management",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "head-of-solutions-co-state-street-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Statewide (MA)",
+      "location_city": ""
+    },
+    {
+      "role": "US Model Portfolio Strategy & Commercialization, Officer",
+      "company": "SSGA Trust Company",
+      "min": 80000,
+      "max": 140000,
+      "location": "Boston, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/US-Model-Portfolio-Strategy---Commercialization--Officer_R-802345",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 60000,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Other",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "us-model-portfolio-s-ssga-trust-comp-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Boston, MA",
+      "location_city": "Boston"
+    },
+    {
+      "role": "Sales Enablement- Summer internship - CRD",
+      "company": "Charles River Systems Inc MA",
+      "min": 41600,
+      "max": 65000,
+      "location": "Massachusetts, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Burlington-Massachusetts/Sales-Enablement--Summer-internship---CRD_R-802510",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 23400,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Sales",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "sales-enablement--su-charles-river-s-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Statewide (MA)",
+      "location_city": ""
+    },
+    {
+      "role": "Project Manager - Summer Internship-CRD",
+      "company": "Charles River Systems Inc MA",
+      "min": 41600,
+      "max": 65000,
+      "location": "Massachusetts, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Burlington-Massachusetts/Project-Manager---Summer-Internship-CRD_R-802513",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 23400,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Management",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "project-manager---su-charles-river-s-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Statewide (MA)",
+      "location_city": ""
+    },
+    {
+      "role": "State Street Product Team - Data Intelligence - Summer Internship 2027",
+      "company": "SSB&T",
+      "min": 41600,
+      "max": 65000,
+      "location": "Boston, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 23400,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Data & Analytics",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "state-street-product-ssb-t-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Boston, MA",
+      "location_city": "Boston"
+    },
+    {
+      "role": "Application Development / Maintenance, VP",
+      "company": "SSB&T",
+      "min": 120000,
+      "max": 202500,
+      "location": "Boston, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Application-Development---Maintenance--VP_R-802457",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 82500,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Management",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "application-developm-ssb-t-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Boston, MA",
+      "location_city": "Boston"
+    },
+    {
+      "role": "Lead Product Owner - AVP",
+      "company": "SSB&T",
+      "min": 90000,
+      "max": 157500,
+      "location": "Boston, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Lead-Product-Owner---AVP_R-802450",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 67500,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Product",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "lead-product-owner---ssb-t-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Boston, MA",
+      "location_city": "Boston"
+    },
+    {
+      "role": "Associate Regional Consultant, AVP, Model Portfolio Solutions – US Wealth - State Street Investment Management",
+      "company": "SSGA Trust Company",
+      "min": 80000,
+      "max": 140000,
+      "location": "Boston, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Associate-Regional-Consultant--AVP--Model-Portfolio-Solutions---US-Wealth_R-802515-2",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 60000,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Management",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "associate-regional-c-ssga-trust-comp-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Boston, MA",
+      "location_city": "Boston"
+    },
+    {
+      "role": "Recon Conversion Analyst - Officer",
+      "company": "SSB&T",
+      "min": 70000,
+      "max": 118750,
+      "location": "Quincy, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Recon-Conversion-Analyst---Officer_R-802528-1",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 48750,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Data & Analytics",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "recon-conversion-ana-ssb-t-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Quincy, MA",
+      "location_city": "Quincy"
+    },
+    {
+      "role": "Alpha Professional Development Program 2027",
+      "company": "SSB&T",
+      "min": 52000,
+      "max": 84760,
+      "location": "Boston, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/XMLNAME--Alpha-Professional-Development-Program-2027_R-799663",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 32760,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Other",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "alpha-professional-d-ssb-t-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Boston, MA",
+      "location_city": "Boston"
+    },
+    {
+      "role": "Technology Regulatory Program Manager",
+      "company": "SSB&T",
+      "min": 170000,
+      "max": 267500,
+      "location": "Quincy, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Technology-Regulatory-Program-Manager_R-802468-1",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 97500,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Management",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "technology-regulator-ssb-t-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Quincy, MA",
+      "location_city": "Quincy"
+    },
+    {
+      "role": "Basket Operations Global Lead, Vice President",
+      "company": "State Street Financl Srvc, Inc",
+      "min": 110000,
+      "max": 181250,
+      "location": "Quincy, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Basket-Operations-Global-Lead--Vice-President_R-802539-4",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 71250,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Operations",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "basket-operations-gl-state-street-fi-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Quincy, MA",
+      "location_city": "Quincy"
+    },
+    {
+      "role": "ETF Servicing and Settlements, Vice President",
+      "company": "State Street Financl Srvc, Inc",
+      "min": 110000,
+      "max": 181250,
+      "location": "Quincy, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/ETF-Servicing-and-Settlements--Vice-President_R-802540-4",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 71250,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Other",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "etf-servicing-and-se-state-street-fi-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Quincy, MA",
+      "location_city": "Quincy"
+    },
+    {
+      "role": "Cryptographic Platform Engineer, Vice President",
+      "company": "SSB&T",
+      "min": 120000,
+      "max": 202500,
+      "location": "Quincy, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Cryptographic-Key-Management-Operations-Engineer_R-795011-1",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 82500,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Engineering",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "cryptographic-platfo-ssb-t-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Quincy, MA",
+      "location_city": "Quincy"
+    },
+    {
+      "role": "Full-stack Development engineer, Assistant Vice President",
+      "company": "SSB&T",
+      "min": 90000,
+      "max": 157500,
+      "location": "Quincy, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Full-stack-Development-engineer--Assistant-Vice-President_R-794435",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 67500,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Engineering",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "full-stack-developme-ssb-t-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Quincy, MA",
+      "location_city": "Quincy"
+    },
+    {
+      "role": "AI Orchestration Engineer, Vice President",
+      "company": "SSB&T",
+      "min": 120000,
+      "max": 202500,
+      "location": "Quincy, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/AI-Orchestration-Engineer_R-794424",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 82500,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Engineering",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "ai-orchestration-eng-ssb-t-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Quincy, MA",
+      "location_city": "Quincy"
+    },
+    {
+      "role": "Cloud , Data and  AI Solution Architect, Assistant Vice President",
+      "company": "SSB&T",
+      "min": 90000,
+      "max": 157500,
+      "location": "Quincy, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Cloud---Data-and--AI-Solution-Architect--Assistant-Vice-President_R-794431",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 67500,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Data & Analytics",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "cloud---data-and--ai-ssb-t-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Quincy, MA",
+      "location_city": "Quincy"
+    },
+    {
+      "role": "Global Head of Liquidity Management",
+      "company": "SSB&T",
+      "min": 225000,
+      "max": 337500,
+      "location": "Boston, MA",
+      "source_url": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Global-Head-of-Liquidity-Management_R-802518-1",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "region": "MA",
+      "_width": 112500,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Other",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "global-head-of-liqui-ssb-t-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Boston, MA",
+      "location_city": "Boston"
+    },
+    {
+      "role": "Sr. Developer, Baseball Systems",
+      "company": "Boston Red Sox",
+      "min": 110000,
+      "max": 130000,
+      "location": "Boston, MA",
+      "source_url": "https://jobs.lever.co/redsox/466ecf1f-c875-40ab-a7ec-0adb3f3f3bdf",
+      "posted": "2026-12-20",
+      "currency": "USD",
+      "archive_path": "ma/2026-12-20/persisted/e0/e0bf79372af29a61b7222aba0321667a04170e1e.html.gz",
+      "region": "MA",
+      "_width": 20000,
+      "_compliant": true,
+      "_nonCompliant": false,
+      "_exempt": false,
+      "_federal": false,
+      "category": "Engineering",
+      "work_mode": "unknown",
+      "salary_type": "annual",
+      "id": "sr--developer--baseb-boston-red-sox-29178801",
+      "status": "active",
+      "date_added": "2026-12-20",
+      "scraped": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "location_display": "Boston, MA",
+      "location_city": "Boston"
     }
   ]
 }
